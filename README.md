@@ -1,29 +1,20 @@
 <div align="center">
 
-# Hi, I'm ARDANARX 👋
+# Hi, I'm ARDANARX 
 
 ### Independent Developer · Building ideas into digital experiences
 
 I build digital products, useful web applications, and creative experiments — one step at a time.
 
-[Projects](#-featured-projects) · [Tech Stack](#-tech-stack) · [About Me](https://ardanarx.vercel.app/index.html)
+[Projects](https://ardanarx.devs.li/project) · [Contact](https://ardanarx.devs.li/contact) · [About Me](https://ardanarx.devs.li/about)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 A selection of products and experiments I'm building. Some projects are still in development.
-
-### MOVIKO
-**Personal finance tracker**
-
-A web app for tracking income and expenses and making everyday money management easier.
-
-- **Focus:** Personal finance, dashboards, and usability
-- **Status:** In development
-- **Demo:** https://moviko.vercel.app
 
 ### Veylt
 **Password manager**
@@ -34,7 +25,7 @@ A password-management project focused on a clean interface and a straightforward
 - **Status:** In development
 - **Demo:** https://veylt.vercel.app/
 
-### Con vio
+### Cevlo
 **Image utility toolkit**
 
 A practical collection of image tools, planned to include compression, resizing, cropping, and format conversion.
@@ -54,7 +45,7 @@ A quiet space for words, ideas, and stories.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 Tools and technologies I use or explore across my projects:
 
@@ -67,16 +58,16 @@ Tools and technologies I use or explore across my projects:
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🌱 Learning by building and improving real projects.
-- 🧩 Interested in web applications, digital products, and useful tools.
-- 🔧 Prefer simple, thoughtful interfaces and practical features.
-- 🚀 Working toward turning ideas into products people can use.
+-  Learning by building and improving real projects.
+-  Interested in web applications, digital products, and useful tools.
+-  Prefer simple, thoughtful interfaces and practical features.
+-  Working toward turning ideas into products people can use.
 
 ---
 
-## 📌 Current Focus
+##  Current Focus
 
 Building and refining independent software projects, improving my development workflow, and documenting what I learn along the way.
 
