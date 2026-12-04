@@ -6,7 +6,7 @@
 
 I build digital products, useful web applications, and creative experiments — one step at a time.
 
-[Projects](https://ardanarx.devs.li/project) · [Contact](https://ardanarx.devs.li/contact) · [About Me](https://ardanarx.devs.li/about)
+[Projects](https://ardanarx.devs.li/project) · [Contact](https://ardanarx.devs.li/contact) · [About](https://ardanarx.devs.li/about)
 
 </div>
 
